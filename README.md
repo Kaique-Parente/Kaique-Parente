@@ -12,7 +12,7 @@
 
 - 📸 Fun fact ** I like taking photos**
 
-- 👨‍💻 The possibility of creating is what captivates me wost in IT.
+- 👨‍💻 The possibility of creating is what captivates me most in IT.
 
 ##
 
